@@ -1,0 +1,47 @@
+{
+  "format": "mnemonpack",
+  "version": 1,
+  "scope": "full",
+  "exportedAt": "2026-11-30T03:13:30.209Z",
+  "source": {
+    "plugin": "dsh-mnemon",
+    "pluginVersion": "0.5.57"
+  },
+  "components": [
+    "runtime",
+    "documents",
+    "memory-spaces"
+  ],
+  "summary": [
+    {
+      "component": "runtime",
+      "files": 3,
+      "bytes": 36,
+      "items": 0
+    },
+    {
+      "component": "documents",
+      "files": 1,
+      "bytes": 38,
+      "items": 0
+    },
+    {
+      "component": "memory-spaces",
+      "files": 1,
+      "bytes": 35,
+      "items": 0
+    }
+  ],
+  "sync": {
+    "channel": "git",
+    "branch": "mnemon-sync",
+    "subdir": "mnemon/",
+    "pushedAt": "2026-11-30T03:13:30.209Z",
+    "machine": {
+      "id": "e2fe73e5-2e6a-41a8-ab1c-be1f201a2846",
+      "label": "LAPTOP-LS32D7C",
+      "createdAt": "2026-11-27T09:07:36.933Z"
+    },
+    "tombstones": []
+  }
+}
