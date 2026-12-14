@@ -1,10 +1,10 @@
 {
   "algorithm": "sha256",
   "files": {
-    "payload/runtime/memories.json": "e2bb83649ce923afe9aa21d3f247585c6463c1533427c470405c0c428d275916",
-    "payload/runtime/USER.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "payload/runtime/memories.json": "26047cd43434f55cbc375fd321fabc39febc7990a8e39e29c248fb99854cfd7e",
+    "payload/runtime/USER.md": "5f3d4eae567399af3326dd7631445354a1404ea5105989267002d86619c7e98f",
     "payload/runtime/MEMORY.md": "c7027aab81d507d601870891244b7cfd0c857a5925bdce767a0c16a37fa2798d",
-    "payload/documents/index.json": "7856bc22c66f9e66f0b3c9994acfabe1acc5d77e5564b5205c38db06a240e0d9",
+    "payload/documents/index.json": "6866dd970905fb90c4ae5035a23596266212e90f1f546d33914c137a67253ca9",
     "payload/documents/active/mnemon-cli-dsh-embedding-2026-11-30-045bcbf5.md": "8a074289ea86b6a4e6186b7e9bccfbc2e6590ea12fa356b8572ca8f44b4f31f9",
     "payload/documents/active/qwen3-4b-2026-11-30-faa62ada.md": "0651782b499f81d11e8c76a0c4c9990b8889f2f227dba0017da9a1136356b4ea",
     "payload/documents/active/dreamina-canvas-cli-windows-2026-12-01-bf8417b3.md": "0217c45f5169b749060e1444ab6a6a58fc77a266386fd6f905e8f5ad55b37dcd",
@@ -22,7 +22,9 @@
     "payload/documents/active/dsh-xdpool-xdpool-bridge-3477-fetch-failed-2026--2c49afc4.md": "f4824c59ce0701ecbe90e6374eb25d1db2cfc265aaef4362d437ce08a8bbf4e9",
     "payload/documents/active/dsh-run-code-invalid-output-program-completion-m-b30de934.md": "8af4c151ddee8822de0478582014ae44004f82d7f3ae92d5e80066869a4d316c",
     "payload/documents/active/magpie-xdpool-bridge-2026-12-12-e5008461.md": "56acd893cb6c0fdffe7b2f5eaaa75324ae2dbd359fd2a8c23e7ae780b3b317b4",
-    "payload/data/.dsh-memory-bodies.json": "057b21784323aca5c6373eddcc935c8c34c772206d5a8b8e29eb465890718bab",
-    "payload/data/default/mnemon.db": "afa89f835cf8ff3c85f9c0c59b56812110716f1a11d00d1c0ee96637e4ad2c72"
+    "payload/documents/active/workbuddy-sdk-turing-sdk-sdk-2026-12-14-fc80f54d.md": "d87b4a07086bfa4494afc20f98d0cbec9a0f7da6fb37cda6164335b73f57e49f",
+    "payload/documents/active/settings-workbuddy-locale-namespace-dsh-workbudd-5ff7b541.md": "5ee78c335db375b2a514fd2436a16a4b2d8e889fd4c7fb4d88a1804ecdc03bcd",
+    "payload/data/.dsh-memory-bodies.json": "a28304249c18c6f1dbe6a1cb5eb433fb30ac3f72c4a5968fd325e4566cf7a53e",
+    "payload/data/default/mnemon.db": "68ad34f5f519c60e542ab32a5f951319032b9c3d30a05e157cf2b082845e1642"
   }
 }

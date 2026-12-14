@@ -2,7 +2,7 @@
   "format": "mnemonpack",
   "version": 1,
   "scope": "full",
-  "exportedAt": "2026-12-14T04:46:41.439Z",
+  "exportedAt": "2026-12-14T11:36:02.438Z",
   "source": {
     "plugin": "dsh-mnemon",
     "pluginVersion": "0.5.68"
@@ -16,19 +16,19 @@
     {
       "component": "runtime",
       "files": 3,
-      "bytes": 758,
-      "items": 1
+      "bytes": 1808,
+      "items": 2
     },
     {
       "component": "documents",
-      "files": 18,
-      "bytes": 122698,
-      "items": 17
+      "files": 20,
+      "bytes": 133410,
+      "items": 19
     },
     {
       "component": "memory-spaces",
       "files": 2,
-      "bytes": 496102,
+      "bytes": 500198,
       "items": 1
     }
   ],
@@ -36,7 +36,7 @@
     "channel": "git",
     "branch": "mnemon-sync",
     "subdir": "mnemon/",
-    "pushedAt": "2026-12-14T04:46:41.439Z",
+    "pushedAt": "2026-12-14T11:36:02.438Z",
     "machine": {
       "id": "f6841938-e74b-4184-843b-428672f22ba7",
       "label": "LAPTOP-LS32D7C",
