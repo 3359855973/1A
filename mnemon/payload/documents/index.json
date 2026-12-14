@@ -1,4 +1,336 @@
 {
   "version": 1,
-  "documents": []
+  "documents": [
+    {
+      "id": "045bcbf5-8436-4113-b265-cbb0b763b08f",
+      "title": "mnemon CLI 与 DSH 记忆空间对接：安装、数据目录统一与 embedding 接入（2026-11-30）",
+      "description": "mnemon CLI 与 DSH 记忆空间对接的安装、目录统一、provider 迁移、embedding 接入与踩坑记录",
+      "status": "active",
+      "filename": "mnemon-cli-dsh-embedding-2026-11-30-045bcbf5.md",
+      "relativePath": "documents/active/mnemon-cli-dsh-embedding-2026-11-30-045bcbf5.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-6227858d-a8b6-4c83-9939-53efdbfa5f9f"
+      ],
+      "createdAt": "2026-11-30T06:44:34.694Z",
+      "updatedAt": "2026-11-30T06:44:34.694Z",
+      "lastAccessedAt": "2026-12-12T01:53:54.319Z",
+      "revision": 1,
+      "contentHash": "0bee8cb74c07fd3ccd8830543a7a34627eb97ad2c0661cb65dd51d68f9591d48",
+      "sizeBytes": 7916,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "faa62ada-63d2-4a7c-b484-5e6495c9c8e7",
+      "title": "本地小模型能否用于记忆召回重排：qwen3:4b 实测结论与替代方案（2026-11-30）",
+      "description": "qwen3:4b 在 Ollama 上做召回重排的实测证据、为何不可行，以及 cross-encoder / 云端 rerank 的替代路线；附 Windows 保留设备名文件的安全删除方法",
+      "status": "active",
+      "filename": "qwen3-4b-2026-11-30-faa62ada.md",
+      "relativePath": "documents/active/qwen3-4b-2026-11-30-faa62ada.md",
+      "sourcePaths": [
+        "草稿"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-b4fff238-e2cf-423a-8c7c-f7f1a2978572"
+      ],
+      "createdAt": "2026-11-30T07:17:49.788Z",
+      "updatedAt": "2026-11-30T07:17:49.788Z",
+      "lastAccessedAt": "2026-12-11T02:52:23.556Z",
+      "revision": 1,
+      "contentHash": "544abf9d43c7e2e2f151d6cb8049226d00b70d8655c31d1405f0441e6d51a626",
+      "sizeBytes": 6674,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "bf8417b3-d2f4-429d-83a0-82e288e3c061",
+      "title": "即梦 dreamina-canvas CLI 安装、登录与可用性验证（Windows，2026-12-01）",
+      "description": "Windows 上安装即梦画布 CLI 与 Skill 的完整可复用流程：schannel 证书错误绕行、install.ps1 -SourceDir 离线安装、DSH 技能目录联接、device flow 授权、可用性验证命令与图片模型清单",
+      "status": "active",
+      "filename": "dreamina-canvas-cli-windows-2026-12-01-bf8417b3.md",
+      "relativePath": "documents/active/dreamina-canvas-cli-windows-2026-12-01-bf8417b3.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-78569d09-f87d-4e42-849c-fb41d9b36d6c"
+      ],
+      "createdAt": "2026-12-01T11:05:25.037Z",
+      "updatedAt": "2026-12-01T11:05:25.037Z",
+      "lastAccessedAt": "2026-12-11T02:44:51.433Z",
+      "revision": 1,
+      "contentHash": "1202fa364e8da6b25942fbaefbb713aaa0b4c1e4567117bb693bfba8a2802485",
+      "sizeBytes": 6472,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e99f5d72-5ca7-4ecb-8651-ecb479a9fe8a",
+      "title": "即梦 jimeng-novel 短剧 CLI 安装、登录授权与 ffmpeg / H.265 成片链路（Windows，2026-12-01）",
+      "description": "Windows 上绕过 schannel/curl 故障安装 jimeng-novel 1.0.13 与 jimeng-drama Skill、device-flow 登录授权、可用性与画布自检、npmmirror 装 ffmpeg 6.1.1、compose/frames 实测、H.265+AAC 编码方案与 h265aac 脚本",
+      "status": "active",
+      "filename": "jimeng-novel-cli-ffmpeg-h-265-windows-2026-12-01-e99f5d72.md",
+      "relativePath": "documents/active/jimeng-novel-cli-ffmpeg-h-265-windows-2026-12-01-e99f5d72.md",
+      "sourcePaths": [
+        "草稿/novel-cli.sh",
+        "草稿/install.ps1",
+        "草稿/install.py",
+        "草稿/package.tar.gz",
+        "草稿/ffmpeg-dl/E01.frames.png"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-27adeefc-b104-400a-8461-219eba71f2cd"
+      ],
+      "createdAt": "2026-12-01T11:28:26.766Z",
+      "updatedAt": "2026-12-01T11:28:26.766Z",
+      "lastAccessedAt": "2026-12-11T02:44:51.433Z",
+      "revision": 1,
+      "contentHash": "d6edbbc1f852864557c9e2f27183b8e2888021e6840b805b6b010f5d6963127b",
+      "sizeBytes": 12356,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "61822163-ca64-4af5-9248-8614a4122d72",
+      "title": "小云雀 Pippit CLI（Windows）安装卡死、二进制恢复与非 VIP 登录死锁（2026-12-01）",
+      "description": "npm EBUSY 与 GitHub postinstall 下载卡死的现象与恢复步骤（.cli-kBRS4cQv 二进制回填）、generate_ak 对非 VIP 返回 ret=3 导致的登录死锁与授权页 permission_denied UI、3 套 xyq 技能落地位置、CLI 能力地图，附即梦报价快照与 Windows 命令行踩坑",
+      "status": "active",
+      "filename": "pippit-cli-windows-vip-2026-12-01-61822163.md",
+      "relativePath": "documents/active/pippit-cli-windows-vip-2026-12-01-61822163.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-74a2c5a9-bd77-4e1d-bf2f-fea1a34169e8"
+      ],
+      "createdAt": "2026-12-01T11:52:35.584Z",
+      "updatedAt": "2026-12-01T11:52:35.584Z",
+      "lastAccessedAt": "2026-12-14T03:59:44.209Z",
+      "revision": 1,
+      "contentHash": "b2e3a0404bd002e91d2df366972909ef8a856729cba3c1781267697591a9505e",
+      "sizeBytes": 8207,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "5445cdfb-6614-4d1b-90b8-fa9ca1b8a545",
+      "title": "dsh-ima 0.1.0 pnpm ERR_PNPM_NO_VERSIONS 根治（tarball 直链，2026-12-04）",
+      "description": "desktop profile 因 dsh-ima 在 npmjs 下架导致 ERR_PNPM_NO_VERSIONS 的根因、tarball 直链修复的四处精确编辑、frozen 与完整 install 验证、备份回退与 pnpm 路径",
+      "status": "active",
+      "filename": "dsh-ima-0-1-0-pnpm-err-pnpm-no-versions-tarball--5445cdfb.md",
+      "relativePath": "documents/active/dsh-ima-0-1-0-pnpm-err-pnpm-no-versions-tarball--5445cdfb.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-54ae7f11-222c-422e-8df0-af3258348e0d"
+      ],
+      "createdAt": "2026-12-04T08:56:04.124Z",
+      "updatedAt": "2026-12-04T08:56:04.124Z",
+      "lastAccessedAt": "2026-12-12T02:02:12.654Z",
+      "revision": 1,
+      "contentHash": "9dd726c6a498c333c9aa933da98b7d609e2edff8dd9222c7298b6cace8efd944",
+      "sizeBytes": 5152,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "93666bb8-b963-47e0-abeb-70415e35404e",
+      "title": "dsh-image-gen 自动更新失败致插件缺失：重复 webserver 路由与重启恢复（2026-12-06）",
+      "description": "dsh-market 后台自动更新 0.12.39→0.12.40 触发 /dsh-image-gen/design/export 重复路由、回滚失败的日志证据、文件完好性核查与重启恢复步骤",
+      "status": "active",
+      "filename": "dsh-image-gen-webserver-2026-12-06-93666bb8.md",
+      "relativePath": "documents/active/dsh-image-gen-webserver-2026-12-06-93666bb8.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-a16ec2b9-fb2a-49bf-8647-d9370438c27c"
+      ],
+      "createdAt": "2026-12-06T08:21:58.257Z",
+      "updatedAt": "2026-12-06T08:21:58.257Z",
+      "lastAccessedAt": "2026-12-08T09:17:00.776Z",
+      "revision": 1,
+      "contentHash": "b4fc27a29ba15a7d6d9dc4e0258b37bd3715fff825990813a7b0caab58a034bb",
+      "sizeBytes": 4321,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "7c1cdcb1-5129-4d9a-8e9a-98f6a1164c8d",
+      "title": "LibTV MCP 授权排障与图生图工作流（Windows / DSH，2026-12-07）",
+      "description": "LibTV OAuth 授权 URL 被 & 截断的排障与根治法；create_project→upload_ticket→PUT OSS→upload_complete→upload_media→create_node→update_node(参考边)→run=true→task_status→inspect_media 的完整图生图链路及各工具参数陷阱（search_models 需 action:search/nodeType；get_model 用 model 非 modelId；upload_ticket 需 file_name/file_size；upload_media 需 name；update_node 的 node 为字符串且需 projectId；leftAdd 为数组）。",
+      "status": "active",
+      "filename": "libtv-mcp-windows-dsh-2026-12-07-7c1cdcb1.md",
+      "relativePath": "documents/active/libtv-mcp-windows-dsh-2026-12-07-7c1cdcb1.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-24268eab-15ef-4170-abb9-2c63d0cf7767"
+      ],
+      "createdAt": "2026-12-07T11:47:11.016Z",
+      "updatedAt": "2026-12-07T11:47:11.016Z",
+      "lastAccessedAt": "2026-12-12T01:53:54.319Z",
+      "revision": 1,
+      "contentHash": "62b6ce85fae7f93356be5da2ff37d6c326b45c708f548f4b19ece41fca0e03ff",
+      "sizeBytes": 6440,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "291995c8-57ff-47db-9a41-490715f86df9",
+      "title": "dsh-cyrene-theme 与 dsh-codex-ui 欢迎页横排变竖排的 CSS 冲突排查（2026-12-08）",
+      "description": "两个 DSH 插件叠加时自定义欢迎语由横排变竖排的根因（headline grid 列宽 CSS 特异性冲突）、两次修复尝试与状态、运行时取证路由与待办交接",
+      "status": "active",
+      "filename": "dsh-cyrene-theme-dsh-codex-ui-css-2026-12-08-291995c8.md",
+      "relativePath": "documents/active/dsh-cyrene-theme-dsh-codex-ui-css-2026-12-08-291995c8.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-d5e7b119-7658-4405-91cb-cca64a09d801"
+      ],
+      "createdAt": "2026-12-08T11:13:23.495Z",
+      "updatedAt": "2026-12-08T11:13:23.495Z",
+      "lastAccessedAt": "2026-12-08T12:05:51.062Z",
+      "revision": 1,
+      "contentHash": "62c0f3310f76ee546ffb1bd5f0fae71cdb8988b44cb11c4f4d1a57a631f41ce9",
+      "sizeBytes": 4697,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a2ca0f7a-7c39-417f-8c4a-dc93972855a3",
+      "title": "已结案：昔涟主题欢迎语竖排的真根因（flex min-content）与 hero.css 免改 node_modules 修复（2026-12-08）",
+      "description": "修正前一份误判文档：竖排真因是官方 _headline 为 flex、艺术字允许换行使 min-content 退化为一字宽，叠加 _fishHitbox 46px 固定槽位；修复改写入 cyrene-theme.json 的 hero.css 注入点（含 A/B 实测数据、注入规则、验证与踩坑）",
+      "status": "active",
+      "filename": "flex-min-content-hero-css-node-modules-2026-12-0-a2ca0f7a.md",
+      "relativePath": "documents/active/flex-min-content-hero-css-node-modules-2026-12-0-a2ca0f7a.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-ea008b5c-343c-4731-be1b-630c736247ab"
+      ],
+      "createdAt": "2026-12-08T12:06:52.310Z",
+      "updatedAt": "2026-12-08T12:06:52.310Z",
+      "lastAccessedAt": "2026-12-08T12:06:52.310Z",
+      "revision": 1,
+      "contentHash": "d6b1ef047a5629b911515fe6f67386e7cba2b14b2aadaf3fcdcf3ddf7b568b8c",
+      "sizeBytes": 6589,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "46b93bd6-0c34-40c1-a0fb-5ec1d9323f74",
+      "title": "DSH NodeJS 诊断 fetch accessor 与 billion-context 共存处理",
+      "description": "experimental-inspector 跳过 globalThis.fetch 抓包的根因、影响范围及 desktop profile 的 captureFetch 配置方法。",
+      "status": "active",
+      "filename": "dsh-nodejs-fetch-accessor-billion-context-46b93bd6.md",
+      "relativePath": "documents/active/dsh-nodejs-fetch-accessor-billion-context-46b93bd6.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-6c7e55fd-21e0-46d2-92b5-df48380c7a31"
+      ],
+      "createdAt": "2026-12-10T05:12:43.150Z",
+      "updatedAt": "2026-12-10T05:12:43.150Z",
+      "lastAccessedAt": "2026-12-10T05:12:43.150Z",
+      "revision": 1,
+      "contentHash": "66e06affa69b0b86ac7437fc537debcec39aad2aba89b1842cde86b810ad69cb",
+      "sizeBytes": 2174,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "40ca0929-fe06-4aca-a3ae-840526aaa775",
+      "title": "C:\\Users 下出现乱码用户目录 鏄熺帴-A~1 的根因排查与清理（2026-12-11）",
+      "description": "中文用户名「星玥-Alocasios」被腾讯 Marvis 沙箱启动器以 UTF-8→GBK 误解码，在 C:\\Users 下凭空生成假用户目录的完整证据链、判定方法与安全清理流程",
+      "status": "active",
+      "filename": "c-users-a-1-2026-12-11-40ca0929.md",
+      "relativePath": "documents/active/c-users-a-1-2026-12-11-40ca0929.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-58ee92cb-51e9-4cf0-8387-2016a8650df8"
+      ],
+      "createdAt": "2026-12-11T02:45:00.394Z",
+      "updatedAt": "2026-12-11T02:45:00.394Z",
+      "lastAccessedAt": "2026-12-11T02:52:23.556Z",
+      "revision": 1,
+      "contentHash": "663a09e78314df0cdaabb568abcc7bf1cc1b71039cfa7f397f7824cb35619f9b",
+      "sizeBytes": 5669,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "180dd755-8b76-4bc6-9e86-96dd2cc77091",
+      "title": "UTF-8⇄GBK 误解码：鏄熺帴式乱码与锟斤拷的共同点与区别（2026-12-11）",
+      "description": "编码学对比：鏄熺帴类乱码=UTF-8 字节被按 GBK 解码（字节完整、可逆）；锟斤拷=非法 UTF-8 被替换为 U+FFFD 后再被 GBK 解码（信息已销毁、不可逆）。含机制、判据与口诀。",
+      "status": "active",
+      "filename": "utf-8-gbk-2026-12-11-180dd755.md",
+      "relativePath": "documents/active/utf-8-gbk-2026-12-11-180dd755.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "session-bd52573f-94f8-47f1-92c8-40c55055fefa"
+      ],
+      "createdAt": "2026-12-11T02:47:28.444Z",
+      "updatedAt": "2026-12-11T02:47:28.444Z",
+      "lastAccessedAt": "2026-12-11T02:52:23.556Z",
+      "revision": 1,
+      "contentHash": "d5c4f73f38f7919ece31906fbd8c05c4b3ecf15587c0b55c1328a98c3e90f118",
+      "sizeBytes": 3523,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "59d61c9a-e047-47b1-a815-99f44ecfc774",
+      "title": "常见乱码成因总谱：从鏄熺帴到锟斤拷到烫烫烫的完整分类（2026-12-11）",
+      "description": "把 Windows/中文环境常见乱码按「可逆误解码」与「不可逆信息销毁」两类归类：UTF-8↔GBK、Latin-1 双重编码、Big5 串味、UTF-16 无 BOM、锟斤拷、烫烫烫/屯屯屯、替换符、截断，以及伪乱码（终端码页、8.3 短名、字体缺字、Git quotepath）。含判读口诀与字节校验法。",
+      "status": "active",
+      "filename": "2026-12-11-59d61c9a.md",
+      "relativePath": "documents/active/2026-12-11-59d61c9a.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "session-bd52573f-94f8-47f1-92c8-40c55055fefa"
+      ],
+      "createdAt": "2026-12-11T02:49:00.021Z",
+      "updatedAt": "2026-12-11T02:49:00.021Z",
+      "lastAccessedAt": "2026-12-11T02:52:23.556Z",
+      "revision": 1,
+      "contentHash": "80351c4b76e8aee81398db76d639a355f95d4ecf4469dd286799ec01021278a4",
+      "sizeBytes": 6160,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "2c49afc4-ec6e-4089-928c-8ed7d1527bdb",
+      "title": "dsh-xdpool「无法连接到 XDPool Bridge（3477）：fetch failed」根因与修复（2026-12-12）",
+      "description": "Magpie 模式插件报 ECONNREFUSED 3477 的完整证据链、插件源码精确定位、Magpie 安装与配对步骤、以及切回 Local 模式的回退路径",
+      "status": "active",
+      "filename": "dsh-xdpool-xdpool-bridge-3477-fetch-failed-2026--2c49afc4.md",
+      "relativePath": "documents/active/dsh-xdpool-xdpool-bridge-3477-fetch-failed-2026--2c49afc4.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-0ed2e599-98c1-4b59-8f6b-fc74497e7f01"
+      ],
+      "createdAt": "2026-12-12T01:52:15.642Z",
+      "updatedAt": "2026-12-12T01:52:15.642Z",
+      "lastAccessedAt": "2026-12-14T03:59:44.209Z",
+      "revision": 1,
+      "contentHash": "1f84e818398e9868247bbb0b49e5a55533531ada689fdc44c54a383ca1a9fd5b",
+      "sizeBytes": 7440,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b30de934-1b0b-41b0-aa9a-75f76272e54b",
+      "title": "DSH run_code 报错 invalid-output: program completion must be lossless JSON —— 复现结论与修法（2026-12-12）",
+      "description": "实测确认 run_code 返回值中 undefined/NaN/Infinity/Map/Set/Buffer/Response/BigInt 会触发 invalid-output 报错，JSON.stringify 不能净化；给出 toJSON 净化函数、速用版与避免原样重试的操作建议。",
+      "status": "active",
+      "filename": "dsh-run-code-invalid-output-program-completion-m-b30de934.md",
+      "relativePath": "documents/active/dsh-run-code-invalid-output-program-completion-m-b30de934.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-aa14355c-da56-4901-a5d6-6c56ee6d520d"
+      ],
+      "createdAt": "2026-12-12T01:54:09.694Z",
+      "updatedAt": "2026-12-12T01:54:09.694Z",
+      "lastAccessedAt": "2026-12-12T02:02:12.654Z",
+      "revision": 1,
+      "contentHash": "efa1bfffbddfbb99321fe6c9ff5a4b42136b729ea00c65d0f5fcc20d25117980",
+      "sizeBytes": 4804,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e5008461-656f-49d0-914f-c6d849ba4b5e",
+      "title": "Magpie 落地与 XDPool Bridge 配对阻断（2026-12-12）",
+      "description": "按用户要求安装 GUI 版 Magpie、切换 DSH 默认模型到 workbuddy/deepseek-v4.1-flash、开机自启与网关鉴权的完整操作记录，以及 Magpie↔XDPool 配对在协议层不可行的硬证据与替代路径",
+      "status": "active",
+      "filename": "magpie-xdpool-bridge-2026-12-12-e5008461.md",
+      "relativePath": "documents/active/magpie-xdpool-bridge-2026-12-12-e5008461.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-7d622e7a-b77e-4f82-96ad-1025daf59a23"
+      ],
+      "createdAt": "2026-12-12T02:52:42.482Z",
+      "updatedAt": "2026-12-12T02:52:42.482Z",
+      "lastAccessedAt": "2026-12-14T03:59:44.209Z",
+      "revision": 1,
+      "contentHash": "97f114937644a8ecfdadeda04c5636cf9c32e11ca1b67056b73aa21563e7dd80",
+      "sizeBytes": 6184,
+      "memoryBodyIds": []
+    }
+  ]
 }

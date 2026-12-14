@@ -1,10 +1,28 @@
 {
   "algorithm": "sha256",
   "files": {
-    "payload/runtime/memories.json": "7c1051f6e2bc3943b7c1dbe4da229694455681b8875a346c99279e555edb733f",
+    "payload/runtime/memories.json": "e2bb83649ce923afe9aa21d3f247585c6463c1533427c470405c0c428d275916",
     "payload/runtime/USER.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "payload/runtime/MEMORY.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "payload/documents/index.json": "02dbd87a6d87bb3eb0cf2d22a87efdf8dd323affa7668abf0720108a5fee366c",
-    "payload/data/.dsh-memory-bodies.json": "dc6020b75bab2ed6109193aea9c3427c22d9d2b6edd223c4c8c6cd87ad0c67dd"
+    "payload/runtime/MEMORY.md": "c7027aab81d507d601870891244b7cfd0c857a5925bdce767a0c16a37fa2798d",
+    "payload/documents/index.json": "7856bc22c66f9e66f0b3c9994acfabe1acc5d77e5564b5205c38db06a240e0d9",
+    "payload/documents/active/mnemon-cli-dsh-embedding-2026-11-30-045bcbf5.md": "8a074289ea86b6a4e6186b7e9bccfbc2e6590ea12fa356b8572ca8f44b4f31f9",
+    "payload/documents/active/qwen3-4b-2026-11-30-faa62ada.md": "0651782b499f81d11e8c76a0c4c9990b8889f2f227dba0017da9a1136356b4ea",
+    "payload/documents/active/dreamina-canvas-cli-windows-2026-12-01-bf8417b3.md": "0217c45f5169b749060e1444ab6a6a58fc77a266386fd6f905e8f5ad55b37dcd",
+    "payload/documents/active/jimeng-novel-cli-ffmpeg-h-265-windows-2026-12-01-e99f5d72.md": "aea7a59627e62f61b06653e2460bc1929cf25ea21be36414410126cd3b5c278d",
+    "payload/documents/active/pippit-cli-windows-vip-2026-12-01-61822163.md": "63885754b6175e5840effce0018ba22b2410dab8695e07de0182edd5169db4ad",
+    "payload/documents/active/dsh-ima-0-1-0-pnpm-err-pnpm-no-versions-tarball--5445cdfb.md": "87f3eba8a1c52e1c992ab725cc66077f216c711fb3ee0596a11d9b2f92d942ce",
+    "payload/documents/active/dsh-image-gen-webserver-2026-12-06-93666bb8.md": "f3900dca436b0f417d945f719608ded4c9d213317cf502e09692d8a33d970f96",
+    "payload/documents/active/libtv-mcp-windows-dsh-2026-12-07-7c1cdcb1.md": "50d950ccfd771769e7df92269ffd33792874ac64b0c7779c04d68955dc791b6e",
+    "payload/documents/active/dsh-cyrene-theme-dsh-codex-ui-css-2026-12-08-291995c8.md": "edbf8bd1aa960221c80d9113127b44e1a424b6aa39e659cfac319b4c9ede47d8",
+    "payload/documents/active/flex-min-content-hero-css-node-modules-2026-12-0-a2ca0f7a.md": "a667674e5761ce5fe77b9fc30a62156ec8b476a848f653bd94707f4946c053b9",
+    "payload/documents/active/dsh-nodejs-fetch-accessor-billion-context-46b93bd6.md": "7b6a60aa5bd45fae91cd695ee527ae367097737ac942f2840ab6236ed77f2044",
+    "payload/documents/active/c-users-a-1-2026-12-11-40ca0929.md": "7fce0f46885961c6a03d78e91c0debf072b48b13566eb37d07d26fb795abf68a",
+    "payload/documents/active/utf-8-gbk-2026-12-11-180dd755.md": "8c0dd88c949d55497bbd9a4cba8903e2d1f49bf4ce5dd3448ef95f0d8053c8a2",
+    "payload/documents/active/2026-12-11-59d61c9a.md": "c35373d152e7c9ba93df103469f1f4801d8192ba34294ca5b9cf09da06f75a83",
+    "payload/documents/active/dsh-xdpool-xdpool-bridge-3477-fetch-failed-2026--2c49afc4.md": "f4824c59ce0701ecbe90e6374eb25d1db2cfc265aaef4362d437ce08a8bbf4e9",
+    "payload/documents/active/dsh-run-code-invalid-output-program-completion-m-b30de934.md": "8af4c151ddee8822de0478582014ae44004f82d7f3ae92d5e80066869a4d316c",
+    "payload/documents/active/magpie-xdpool-bridge-2026-12-12-e5008461.md": "56acd893cb6c0fdffe7b2f5eaaa75324ae2dbd359fd2a8c23e7ae780b3b317b4",
+    "payload/data/.dsh-memory-bodies.json": "057b21784323aca5c6373eddcc935c8c34c772206d5a8b8e29eb465890718bab",
+    "payload/data/default/mnemon.db": "afa89f835cf8ff3c85f9c0c59b56812110716f1a11d00d1c0ee96637e4ad2c72"
   }
 }
