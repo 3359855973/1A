@@ -174,7 +174,7 @@
       ],
       "createdAt": "2026-12-08T11:13:23.495Z",
       "updatedAt": "2026-12-08T11:13:23.495Z",
-      "lastAccessedAt": "2026-12-08T12:05:51.062Z",
+      "lastAccessedAt": "2026-12-15T02:27:24.574Z",
       "revision": 1,
       "contentHash": "62c0f3310f76ee546ffb1bd5f0fae71cdb8988b44cb11c4f4d1a57a631f41ce9",
       "sizeBytes": 4697,
@@ -193,7 +193,7 @@
       ],
       "createdAt": "2026-12-08T12:06:52.310Z",
       "updatedAt": "2026-12-08T12:06:52.310Z",
-      "lastAccessedAt": "2026-12-08T12:06:52.310Z",
+      "lastAccessedAt": "2026-12-15T02:27:24.574Z",
       "revision": 1,
       "contentHash": "d6b1ef047a5629b911515fe6f67386e7cba2b14b2aadaf3fcdcf3ddf7b568b8c",
       "sizeBytes": 6589,
@@ -288,7 +288,7 @@
       ],
       "createdAt": "2026-12-12T01:52:15.642Z",
       "updatedAt": "2026-12-12T01:52:15.642Z",
-      "lastAccessedAt": "2026-12-14T04:54:03.325Z",
+      "lastAccessedAt": "2026-12-15T02:27:24.574Z",
       "revision": 1,
       "contentHash": "1f84e818398e9868247bbb0b49e5a55533531ada689fdc44c54a383ca1a9fd5b",
       "sizeBytes": 7440,
@@ -368,6 +368,44 @@
       "revision": 1,
       "contentHash": "cd89eabef878191f60a9eb9af144fd7540a3c9465e7f43b782408c7338aef011",
       "sizeBytes": 3897,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ff2cdc6d-be24-4851-8394-87cbc457b029",
+      "title": "DSH 0.3.0 升级后 dsh-cyrene-theme 输入框占位文字重叠：根因与 client.js 修复（2026-12-15）",
+      "description": "0.3.0-rc.2 重构 composer 占位后主题的 ::after hack 与原字叠印：占位 div 未建立定位上下文 + sessionId 走 conversation.input.placeholder slot；记录 client.js 的三处修复、语法验证与取证踩坑",
+      "status": "active",
+      "filename": "dsh-0-3-0-dsh-cyrene-theme-client-js-2026-12-15-ff2cdc6d.md",
+      "relativePath": "documents/active/dsh-0-3-0-dsh-cyrene-theme-client-js-2026-12-15-ff2cdc6d.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-57027953-558b-4d76-83b6-628d156fb225"
+      ],
+      "createdAt": "2026-12-15T02:00:16.553Z",
+      "updatedAt": "2026-12-15T02:00:16.553Z",
+      "lastAccessedAt": "2026-12-15T02:27:24.574Z",
+      "revision": 1,
+      "contentHash": "36f436d9ba3566e93ac7c6ad47845ab5538a065b610eea4262acbd6794cdf7ba",
+      "sizeBytes": 5789,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "379b5760-e46d-4755-a681-21d927f2f1d4",
+      "title": "dsh-cyrene-theme 0.3.0 占位重叠结案：验证有效→撤销还原→反馈作者→工作区清理（2026-12-15）",
+      "description": "cc59867 的后续结案：运行时确认修复有效、用户要求撤销后当前为原样、GitHub 403 无法代提 issue 改由用户自提、工作区临时文件清理校验。含 list_issues state 大写等工具怪癖",
+      "status": "active",
+      "filename": "dsh-cyrene-theme-0-3-0-2026-12-15-379b5760.md",
+      "relativePath": "documents/active/dsh-cyrene-theme-0-3-0-2026-12-15-379b5760.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-67edea28-a0a2-4ab9-a540-766f013e06a7"
+      ],
+      "createdAt": "2026-12-15T02:27:53.467Z",
+      "updatedAt": "2026-12-15T02:27:53.467Z",
+      "lastAccessedAt": "2026-12-15T02:27:53.467Z",
+      "revision": 1,
+      "contentHash": "3c8dc42f063033880aad3777e9ce1bb2b0e1194cacfaae841c90a292f22cf934",
+      "sizeBytes": 4332,
       "memoryBodyIds": []
     }
   ]
